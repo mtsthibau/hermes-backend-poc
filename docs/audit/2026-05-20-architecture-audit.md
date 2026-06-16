@@ -1,4 +1,4 @@
-# Architecture Audit — poc-hermes-server
+# Architecture Audit — hermes-backend
 
 **Auditor**: Architecture Auditor (adversarial review)
 **Date**: 2026-05-20
@@ -420,7 +420,7 @@ Compiler then catches typos and missing cases.
 
 **Status**: Open
 
-The project is named `poc-hermes-server`. This name appears in Docker image tags, Prometheus service labels, Pino log base fields, and every document header. If this becomes production software — which the 4-phase roadmap and 28-week timeline confirms — rename to `hermes-server` before Phase 1 ships. Renaming later requires updating CI pipelines, dashboards, alert rules, and log queries. The cost today is one `find/replace`.
+The project is named `hermes-backend`. This name appears in Docker image tags, Prometheus service labels, Pino log base fields, and every document header. If this becomes production software — which the 4-phase roadmap and 28-week timeline confirms — rename to `hermes-server` before Phase 1 ships. Renaming later requires updating CI pipelines, dashboards, alert rules, and log queries. The cost today is one `find/replace`.
 
 ---
 

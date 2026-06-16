@@ -1,6 +1,6 @@
 # Phase 3 — Chat-Native Messaging & Synchronization
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Phase Duration**: Weeks 13–20  
 **Prerequisites**: Phase 2 complete and deployed  
 **Goal**: Full chat-native messaging model, delivery tracking, offline sync engine, and email interoperability

@@ -1,6 +1,6 @@
 # WebRTC Architecture
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Status**: Architecture Design  
 **Last Updated**: 2026-06-10
 
@@ -70,7 +70,7 @@ The platform requires real-time audio communication to enable voice conversation
 └────────────╪══════════════════════╪═════════════════════════╪═════════════╝
              │                      │                         │
 ┌────────────▼══════════════════════▼═════════════════════════▼═════════════╗
-║                      poc-hermes-server                                    ║
+║                      hermes-backend                                    ║
 ║                                                                           ║
 ║  ┌────────────────────────────────────────────────────────────────────┐   ║
 ║  │                  WebSocket Gateway (Signaling Layer)               │   ║

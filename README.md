@@ -1,4 +1,4 @@
-# poc-hermes-server
+# hermes-backend
 
 > **HERMES — High-frequency Emergency and Rural Multimedia Exchange System**
 > Next-generation communication platform server
@@ -12,7 +12,7 @@
 
 ## Overview
 
-`poc-hermes-server` is a ground-up redesign of the backend infrastructure powering Hermes communication stations. The platform enables communities in remote or disaster-affected areas to exchange messages, files, audio, and coordinates over HF radio (3–30 MHz shortwave), where no internet, cell towers, or satellites are available.
+`hermes-backend` is a ground-up redesign of the backend infrastructure powering Hermes communication stations. The platform enables communities in remote or disaster-affected areas to exchange messages, files, audio, and coordinates over HF radio (3–30 MHz shortwave), where no internet, cell towers, or satellites are available.
 
 This project replaces the legacy PHP/Lumen `hermes-api` and the C-embedded `sbitx_websocket` server with a production-grade, event-driven, realtime-capable, offline-first backend architecture.
 
@@ -45,7 +45,7 @@ This project replaces the legacy PHP/Lumen `hermes-api` and the C-embedded `sbit
 └────────────┬──────────────────────┬──────────────────┬───────────────┘
              │ HTTPS REST           │ WSS              │ WebRTC (SRTP)
 ┌────────────▼──────────────────────▼──────────────────▼───────────────┐
-│                        poc-hermes-server                              │
+│                        hermes-backend                              │
 │  ┌──────────────────┐  ┌──────────────────┐  ┌─────────────────────┐ │
 │  │   REST API       │  │  WebSocket       │  │  WebRTC Signaling   │ │
 │  │   (Fastify)      │  │  Gateway         │  │  + mediasoup SFU    │ │
@@ -141,7 +141,7 @@ This project replaces the legacy PHP/Lumen `hermes-api` and the C-embedded `sbit
 ## Project Structure
 
 ```
-poc-hermes-server/
+hermes-backend/
 ├── src/
 │   ├── api/                    # Fastify HTTP routes, controllers, middleware
 │   │   ├── v1/
@@ -212,8 +212,8 @@ poc-hermes-server/
 
 ```bash
 # Clone and install
-git clone https://github.com/your-org/poc-hermes-server
-cd poc-hermes-server
+git clone https://github.com/your-org/hermes-backend
+cd hermes-backend
 npm install
 
 # Configure environment

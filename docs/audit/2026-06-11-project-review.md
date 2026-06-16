@@ -1,4 +1,4 @@
-# Project Review — poc-hermes-server
+# Project Review — hermes-backend
 
 **Reviewer**: Backend Architect  
 **Date**: 2026-06-11  
@@ -111,7 +111,7 @@ This keeps each phase deliverable as a shippable milestone rather than a half-fi
 
 ### 2.4 Project Name Contains "poc-" But Is Not a Proof of Concept — MEDIUM
 
-**Problem**: The project is named `poc-hermes-server`. This name propagates into:
+**Problem**: The project is named `hermes-backend`. This name propagates into:
 - Docker image tags
 - Prometheus `service` labels
 - Pino log `base` fields
@@ -232,7 +232,7 @@ These must be completed before any implementation code is written:
 
 | # | Action | Owner | Urgency |
 |---|---|---|---|
-| 1 | Rename repository from `poc-hermes-server` to `hermes-server` | Engineering Lead | Now |
+| 1 | Rename repository from `hermes-backend` to `hermes-server` | Engineering Lead | Now |
 | 2 | Create `docs/compatibility/hermes-api-endpoint-inventory.md` with all legacy routes | Backend Engineer | Before Phase 1 starts |
 | 3 | Document `poc-hermes-app` compatibility ownership and test strategy | Engineering Lead | Before Phase 1 starts |
 | 4 | Validate memory budget for full stack on RPi 4 (or equivalent ARM hardware) | DevOps / Backend | Before M-1 |

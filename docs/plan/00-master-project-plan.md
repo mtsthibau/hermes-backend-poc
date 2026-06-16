@@ -1,6 +1,6 @@
 # HERMES Server — Master Software Development Plan
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Document**: Master Project Plan (MPP-001)  
 **Version**: 1.0  
 **Date**: 2026-06-10  
@@ -33,7 +33,7 @@
 
 ### 1.1 Mission Statement
 
-HERMES (High-frequency Emergency and Rural Multimedia Exchange System) is a next-generation backend for HF radio communication stations that serve remote, rural, and disaster-affected communities. `poc-hermes-server` replaces the existing PHP-based `hermes-api` with a production-grade TypeScript server built for years of evolution, operational resilience, and extensibility.
+HERMES (High-frequency Emergency and Rural Multimedia Exchange System) is a next-generation backend for HF radio communication stations that serve remote, rural, and disaster-affected communities. `hermes-backend` replaces the existing PHP-based `hermes-api` with a production-grade TypeScript server built for years of evolution, operational resilience, and extensibility.
 
 ### 1.2 Primary Objectives
 
@@ -658,13 +658,13 @@ Each phase milestone (M-1 through M-4) constitutes a versioned release:
 
 ## 14. poc-hermes-app Compatibility Matrix
 
-> **This section defines the mandatory compatibility contract between `poc-hermes-server` and `poc-hermes-app`.**
+> **This section defines the mandatory compatibility contract between `hermes-backend` and `poc-hermes-app`.**
 
 ### 14.1 API Endpoints Used by poc-hermes-app
 
 The following endpoint groups are known to be consumed by `poc-hermes-app` and must remain compatible:
 
-| Endpoint Group | Status in hermes-api | Status in poc-hermes-server |
+| Endpoint Group | Status in hermes-api | Status in hermes-backend |
 |---|---|---|
 | `POST /api/v1/auth/login` | Existing | Must be wire-compatible (same request/response shape) |
 | `GET /api/v1/radio/status` | Existing | Must return same field names; new fields allowed |

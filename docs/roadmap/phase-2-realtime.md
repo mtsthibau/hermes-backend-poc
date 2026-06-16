@@ -1,6 +1,6 @@
 # Phase 2 — Real-Time Infrastructure
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Phase Duration**: Weeks 7–12  
 **Prerequisites**: Phase 1 complete and deployed  
 **Goal**: WebSocket gateway, event-driven radio telemetry, backend WebRTC foundations, and background job infrastructure

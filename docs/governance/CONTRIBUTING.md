@@ -1,4 +1,4 @@
-# Contributing to poc-hermes-server
+# Contributing to hermes-backend
 
 Thank you for contributing. This document defines the engineering workflow for this project. All contributions must follow these guidelines to maintain code quality and traceability.
 
@@ -12,7 +12,7 @@ Thank you for contributing. This document defines the engineering workflow for t
 
 ```bash
 git clone <repo>
-cd poc-hermes-server
+cd hermes-backend
 cp .env.example .env
 docker compose up -d
 npm install

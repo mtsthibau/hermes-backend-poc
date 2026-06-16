@@ -1,6 +1,6 @@
 # Phase 2 — Real-Time Infrastructure Task List
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Phase Duration**: Weeks 7–12  
 **Prerequisites**: Phase 1 complete — M-1 gate passed  
 **Generated**: 2026-06-10  

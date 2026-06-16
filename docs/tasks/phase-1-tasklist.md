@@ -1,6 +1,6 @@
 # Phase 1 — Foundation Task List
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Phase Duration**: Weeks 1–6  
 **Prerequisites**: None  
 **Generated**: 2026-06-10  

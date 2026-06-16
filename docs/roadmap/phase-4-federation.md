@@ -1,6 +1,6 @@
 # Phase 4 — Federation & Distribution
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Phase Duration**: Weeks 21–28  
 **Prerequisites**: Phase 3 complete and stable in production  
 **Goal**: Multi-station synchronization, NATS JetStream migration, advanced WebRTC, and federation readiness

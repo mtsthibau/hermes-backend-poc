@@ -1,6 +1,6 @@
 # Phase 1 — Foundation
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Phase Duration**: Weeks 1–6  
 **Goal**: Production-ready server with all existing hermes-api functionality, proper infrastructure, auth, and the Hardware Abstraction Layer
 

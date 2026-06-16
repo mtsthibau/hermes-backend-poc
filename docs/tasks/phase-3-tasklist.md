@@ -1,6 +1,6 @@
 # Phase 3 — Chat-Native Messaging & Synchronization Task List
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Phase Duration**: Weeks 13–20  
 **Prerequisites**: Phase 2 complete — M-2 gate passed  
 **Generated**: 2026-06-10  

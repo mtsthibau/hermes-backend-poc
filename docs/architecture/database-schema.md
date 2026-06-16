@@ -1,6 +1,6 @@
 # Database Schema Design
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Status**: Architecture Design  
 **Last Updated**: 2026-05-20
 

@@ -1,6 +1,6 @@
 # Messaging Domain Model
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Status**: Architecture Design  
 **Last Updated**: 2026-05-20
 
@@ -344,7 +344,7 @@ interface MessagingService {
 
 ## 11. Comparison: Old Model vs New Model
 
-| Feature | Old (hermes-api) | New (poc-hermes-server) |
+| Feature | Old (hermes-api) | New (hermes-backend) |
 |---|---|---|
 | Message container | inbox / outbox | conversation |
 | Message format | HMP (.tar.gz) | JSON + optional envelope |

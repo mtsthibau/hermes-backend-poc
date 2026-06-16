@@ -1,6 +1,6 @@
 # Observability & Reliability
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Status**: Architecture Design  
 **Last Updated**: 2026-05-20
 
@@ -24,7 +24,7 @@ import pino from 'pino'
 export const logger = pino({
   level: process.env.LOG_LEVEL ?? 'info',
   base: {
-    service: 'poc-hermes-server',
+    service: 'hermes-backend',
     version: process.env.npm_package_version,
     environment: process.env.NODE_ENV,
   },
@@ -63,9 +63,9 @@ app.addHook('onRequest', async (request) => {
 ### Log Output Examples
 
 ```json
-{"level":"info","time":"2026-05-20T14:32:00.000Z","service":"poc-hermes-server","requestId":"uuid-123","userId":"uuid-456","msg":"POST /api/v1/conversations/uuid-789/messages 201","statusCode":201,"durationMs":12}
+{"level":"info","time":"2026-05-20T14:32:00.000Z","service":"hermes-backend","requestId":"uuid-123","userId":"uuid-456","msg":"POST /api/v1/conversations/uuid-789/messages 201","statusCode":201,"durationMs":12}
 
-{"level":"error","time":"2026-05-20T14:32:05.000Z","service":"poc-hermes-server","requestId":"uuid-124","msg":"HAL command failed","command":"set_frequency","error":{"code":"COMMAND_TIMEOUT","message":"sbitx_client did not respond within 5000ms"}}
+{"level":"error","time":"2026-05-20T14:32:05.000Z","service":"hermes-backend","requestId":"uuid-124","msg":"HAL command failed","command":"set_frequency","error":{"code":"COMMAND_TIMEOUT","message":"sbitx_client did not respond within 5000ms"}}
 ```
 
 ---
@@ -156,7 +156,7 @@ import { SEMRESATTRS_SERVICE_NAME } from '@opentelemetry/semantic-conventions'
 
 const sdk = new NodeSDK({
   resource: new Resource({
-    [SEMRESATTRS_SERVICE_NAME]: 'poc-hermes-server',
+    [SEMRESATTRS_SERVICE_NAME]: 'hermes-backend',
   }),
   traceExporter: new OTLPTraceExporter({
     url: process.env.OTEL_EXPORTER_OTLP_ENDPOINT,

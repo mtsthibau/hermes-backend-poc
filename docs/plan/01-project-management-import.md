@@ -1,4 +1,4 @@
-# Project Management Import — poc-hermes-server
+# Project Management Import — hermes-backend
 # Format: Compatible with GitHub Projects, Jira CSV import, and Azure DevOps
 # Generated: 2026-06-10
 

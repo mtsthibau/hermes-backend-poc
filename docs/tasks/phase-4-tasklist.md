@@ -1,6 +1,6 @@
 # Phase 4 — Federation & Distribution Task List
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Phase Duration**: Weeks 21–28  
 **Prerequisites**: Phase 3 complete and stable in production — M-3 gate passed  
 **Generated**: 2026-06-10  

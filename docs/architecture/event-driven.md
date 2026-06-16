@@ -1,6 +1,6 @@
 # Event-Driven Backend Architecture
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Status**: Architecture Design  
 **Last Updated**: 2026-06-10
 

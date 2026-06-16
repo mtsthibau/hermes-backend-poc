@@ -1,6 +1,6 @@
 # System Architecture Overview
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Status**: Architecture Design  
 **Last Updated**: 2026-05-20
 
@@ -8,7 +8,7 @@
 
 ## 1. Mission
 
-The `poc-hermes-server` is the next-generation backend for HERMES stations — a platform that allows remote, rural, and disaster-affected communities to exchange messages, files, audio, and GPS coordinates over HF radio. The server must work reliably with intermittent connectivity, low-bandwidth radio links, and devices operating in harsh field environments.
+The `hermes-backend` is the next-generation backend for HERMES stations — a platform that allows remote, rural, and disaster-affected communities to exchange messages, files, audio, and GPS coordinates over HF radio. The server must work reliably with intermittent connectivity, low-bandwidth radio links, and devices operating in harsh field environments.
 
 The architecture is designed for **years of evolution**, not a temporary fix. Every decision prioritizes long-term maintainability, operational resilience, and extensibility over short-term convenience.
 
@@ -322,7 +322,7 @@ docker compose up
   → postgres (port 5432)
   → redis (port 6379)
   → coturn (ports 3478, 5349)
-  → poc-hermes-server (port 3000)
+  → hermes-backend (port 3000)
   → SimulatedRadioDriver (no hardware needed)
 ```
 
@@ -330,7 +330,7 @@ docker compose up
 
 ```
 nginx (TLS termination, reverse proxy)
-  → poc-hermes-server (systemd service or Docker)
+  → hermes-backend (systemd service or Docker)
   → PostgreSQL (local or remote)
   → Redis (local, with persistence enabled)
   → coturn (STUN/TURN server)
@@ -341,9 +341,9 @@ nginx (TLS termination, reverse proxy)
 
 ```
 NATS JetStream cluster (message broker)
-  → Station A: poc-hermes-server (publishes/subscribes)
-  → Station B: poc-hermes-server (publishes/subscribes)
-  → Station C: poc-hermes-server (publishes/subscribes)
+  → Station A: hermes-backend (publishes/subscribes)
+  → Station B: hermes-backend (publishes/subscribes)
+  → Station C: hermes-backend (publishes/subscribes)
   → Shared PostgreSQL (or station-local with replication)
 ```
 

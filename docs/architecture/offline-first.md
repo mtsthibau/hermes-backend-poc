@@ -1,6 +1,6 @@
 # Offline-First & Synchronization Architecture
 
-**Project**: poc-hermes-server  
+**Project**: hermes-backend  
 **Status**: Architecture Design  
 **Last Updated**: 2026-06-10
 
@@ -51,7 +51,7 @@ A system that assumes persistent connectivity will fail its users in the exact m
                             │ WebSocket: SYNC_REQUEST { cursors }
                             ▼
 ┌──────────────────────────────────────────────────────────────────┐
-│                      poc-hermes-server                           │
+│                      hermes-backend                           │
 │  ┌─────────────────────────────────────────────────────────┐    │
 │  │ SyncService                                             │    │
 │  │  1. Validate user/device cursors                        │    │
